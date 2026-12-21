@@ -48,25 +48,35 @@
     }
 
     .links {
-      margin-top: 22px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 22px;
     }
 
     .links a {
-      color: #527A9E;
-      text-decoration: none;
-      margin-right: 18px;
-      font-size: 15px;
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #527A9E;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #527A9E;
+    font-size: 14px;
+    transition: all 0.2s ease;
     }
 
     .links a:hover {
-      text-decoration: underline;
+    background-color: #527A9E;
+    color: white;
     }
 
     .headshot {
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      border-radius: 8px;
+    width: 180px !important;
+    height: 220px !important;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    }
     }
 
     h2 {
@@ -166,7 +176,7 @@
 
       <div class="education-item">
         <h3>University of California, Davis</h3>
-        <p>Ph.D. in Social-Personality Social-Personality Psychology | In Progress</p>
+        <p>Ph.D. in Social-Personality Social-Personality Psychology |<em>In Progress</em></p>
       </div>
 
       <div class="education-item">
