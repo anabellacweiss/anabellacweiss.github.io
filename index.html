@@ -71,11 +71,12 @@
     }
 
     .headshot {
-    width: 180px !important;
-    height: 220px !important;
+    width: 160px;
+    height: 200px;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 0;
     display: block;
+    flex-shrink: 0;
     }
     }
 
@@ -97,7 +98,7 @@
     }
 
     .education-item {
-      margin-bottom: 22px;
+      margin-bottom: 12px;
     }
 
     .education-item h3 {
@@ -121,13 +122,12 @@
         align-items: flex-start;
       }
 
-      .headshot {
-    width: 170px;
-    height: 210px;
+     .headshot {
+    width: 160px;
+    height: 200px;
+    max-width: 100%;
     object-fit: cover;
     border-radius: 0;
-    display: block;
-    flex-shrink: 0;
     }
     }
   </style>
