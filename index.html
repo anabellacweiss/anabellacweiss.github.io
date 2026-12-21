@@ -48,35 +48,37 @@
     }
 
     .links {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-top: 22px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 22px;
     }
 
     .links a {
-    display: inline-block;
-    padding: 8px 16px;
-    border: 1px solid #527A9E;
-    border-radius: 6px;
-    text-decoration: none;
-    color: #527A9E;
-    font-size: 14px;
-    transition: all 0.2s ease;
+      display: inline-block;
+      padding: 8px 16px;
+      border: 1px solid #527A9E;
+      border-radius: 6px;
+      text-decoration: none;
+      color: #527A9E;
+      font-size: 14px;
+      transition: all 0.2s ease;
     }
 
     .links a:hover {
-    background-color: #527A9E;
-    color: white;
+      background-color: #527A9E;
+      color: white;
     }
 
+    /* Picture styling */
     .headshot {
-    width: 160px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 0;
-    display: block;
-    flex-shrink: 0;
+      width: 180px;
+      height: auto;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 0;
+      display: block;
+      flex-shrink: 0;
     }
 
     h2 {
@@ -86,10 +88,11 @@
       padding-bottom: 8px;
       margin-bottom: 20px;
     }
+
     .bio-divider {
-    border: 0;
-    border-top: 1px solid #C7D9E8;
-    margin: 0 0 25px;
+      border: 0;
+      border-top: 1px solid #C7D9E8;
+      margin: 0 0 25px;
     }
 
     section {
@@ -120,14 +123,6 @@
         flex-direction: column-reverse;
         align-items: flex-start;
       }
-
-     .headshot {
-    width: 160px;
-    height: 200px;
-    max-width: 100%;
-    object-fit: cover;
-    border-radius: 0;
-    }
     }
   </style>
 </head>
@@ -141,7 +136,7 @@
         <h1>Anabella Weiss</h1>
 
         <div class="subtitle">
-           <strong>Ph.D. Student in Social-Personality Psychology</strong><br>
+          <strong>Ph.D. Student in Social-Personality Psychology</strong><br>
           University of California, Davis
         </div>
 
@@ -154,28 +149,32 @@
       </div>
 
       <img
-      src="images/headshot.jpg"
-      alt="Anabella Weiss"
-      style="width: 160px; height: 200px; object-fit: cover;"
+        src="images/headshot.jpg"
+        alt="Anabella Weiss"
+        class="headshot"
       >
     </div>
+
     <hr class="bio-divider">
+
     <section>
       <p>
         I am a current PhD student in Social-Personality Psychology
         at the University of California, Davis, working with
-        Dr. Ariel Mosley. My research interests center on 
-        how culture, race, and identity operate within and shape intimate relationships 
-        (e.g., family and romantic relationships), with the broader goal of understanding how 
+        Dr. Ariel Mosley. My research interests center on
+        how culture, race, and identity operate within and shape intimate relationships
+        (e.g., family and romantic relationships), with the broader goal of understanding how
         to foster positive intergroup and intragroup relations.
       </p>
     </section>
 
     <section>
       <h2>Education</h2>
+
       <div class="education-item">
         <h3>University of California, Davis</h3>
-        <p>Ph.D. in Social-Personality Psychology | <em>In Progress</em></p>      </div>
+        <p>Ph.D. in Social-Personality Psychology | <em>In Progress</em></p>
+      </div>
 
       <div class="education-item">
         <h3>University of Michigan</h3>
