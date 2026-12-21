@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anabella Weiss</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: #EAF3FA;
+      color: #24364B;
+      font-family: Georgia, 'Times New Roman', serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 70px auto;
+      padding: 40px;
+    }
+
+    .intro {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      margin-bottom: 55px;
+    }
+
+    .intro-text {
+      flex: 1;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin: 0 0 8px;
+      color: #24364B;
+    }
+
+    .subtitle {
+      color: #607D98;
+      font-size: 17px;
+    }
+
+    .links {
+      margin-top: 22px;
+    }
+
+    .links a {
+      color: #527A9E;
+      text-decoration: none;
+      margin-right: 18px;
+      font-size: 15px;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    .headshot {
+      width: 250px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    h2 {
+      font-size: 25px;
+      color: #24364B;
+      border-bottom: 1px solid #C7D9E8;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    .education-item {
+      margin-bottom: 22px;
+    }
+
+    .education-item h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .education-item p {
+      margin: 3px 0;
+      color: #607D98;
+    }
+
+    @media (max-width: 650px) {
+      .container {
+        margin: 25px auto;
+        padding: 25px;
+      }
+
+      .intro {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+
+      .headshot {
+        width: 200px;
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="intro">
+      <div class="intro-text">
+        <h1>Anabella Weiss</h1>
+
+        <div class="subtitle">
+          Ph.D. Student in Social-Personality Psychology<br>
+          University of California, Davis
+        </div>
+
+        <div class="links">
+          <a href="#" target="_blank">LinkedIn</a>
+          <a href="#" target="_blank">Lab</a>
+          <a href="mailto:YOUR_EMAIL">Email</a>
+          <a href="#">CV</a>
+        </div>
+      </div>
+
+      <img
+        src="images/headshot.jpg"
+        alt="Anabella Weiss"
+        class="headshot"
+      >
+    </div>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I am a current PhD student in Social-Personality Psychology
+        at the University of California, Davis, working with
+        Dr. Ariel J. Mosley. My research interests center on 
+        how culture, race, and identity operate within and shape intimate relationships 
+        (e.g., family and romantic relationships), with the broader goal of understanding how 
+        to foster positive intergroup and intragroup relations.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <div class="education-item">
+        <h3>University of California, Davis</h3>
+        <p>Ph.D. in Social-Personality Social-Personality Psychology | In Progress</p>
+      </div>
+
+      <div class="education-item">
+        <h3>University of Michigan</h3>
+        <p>B.A. in Psychology | December 2025</p>
+      </div>
+
+    </section>
+
+  </div>
+
+</body>
+</html>
