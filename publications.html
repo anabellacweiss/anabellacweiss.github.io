@@ -32,20 +32,11 @@
       align-items: center;
       justify-content: space-between;
       gap: 50px;
-      margin-bottom: 25px;
+      margin-bottom: 30px;
     }
 
     .intro-text {
       flex: 1;
-    }
-
-    .headshot {
-      width: 300px;
-      height: auto;
-      object-fit: contain;
-      border-radius: 0;
-      display: block;
-      flex-shrink: 0;
     }
 
     h1 {
@@ -54,27 +45,16 @@
       color: #24364B;
     }
 
-    h2 {
-      font-size: 25px;
-      color: #24364B;
-      border-bottom: 1px solid #C7D9E8;
-      padding-bottom: 8px;
-      margin-bottom: 20px;
-    }
-
     .subtitle {
       color: #607D98;
       font-size: 17px;
     }
-
-    /* NAVIGATION LINKS */
 
     .links {
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
       margin-top: 22px;
-      margin-bottom: 35px;
     }
 
     .links a {
@@ -93,7 +73,24 @@
       color: white;
     }
 
-    /* PUBLICATION SECTIONS */
+    .headshot {
+      width: 300px;
+      height: auto;
+      object-fit: contain;
+      border-radius: 0;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    /* PUBLICATION HEADINGS */
+
+    h2 {
+      font-size: 25px;
+      color: #24364B;
+      border-bottom: 1px solid #C7D9E8;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
 
     section {
       margin-bottom: 45px;
@@ -140,12 +137,11 @@
       .intro {
         flex-direction: column-reverse;
         align-items: flex-start;
-        gap: 20px;
       }
 
       .headshot {
-        width: 100%;
-        max-width: 300px;
+        width: 300px;
+        max-width: 100%;
         height: auto;
       }
     }
@@ -167,6 +163,13 @@
         <div class="subtitle">
           <strong>Anabella Weiss | University of California, Davis</strong>
         </div>
+
+        <div class="links">
+          <a href="index.html">Home</a>
+          <a href="publications.html">Publications</a>
+          <a href="https://www.linkedin.com/in/anabellaweiss/" target="_blank">LinkedIn</a>
+          <a href="mailto:anabweiss@ucdavis.edu">Email</a>
+        </div>
       </div>
 
       <img
@@ -175,15 +178,6 @@
         class="headshot"
       >
 
-    </div>
-
-    <!-- NAVIGATION LINKS -->
-
-    <div class="links">
-      <a href="index.html">Home</a>
-      <a href="publications.html">Publications</a>
-      <a href="https://www.linkedin.com/in/anabellaweiss/" target="_blank">LinkedIn</a>
-      <a href="mailto:anabweiss@ucdavis.edu">Email</a>
     </div>
 
     <!-- PUBLICATIONS -->
